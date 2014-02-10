@@ -16,7 +16,7 @@ O que a gente tá fazendo não é novidade, esse modelo já existe e cada vez ma
 Nesse caso não estamos [re-inventando](http://www.joelonsoftware.com/articles/fog0000000007.html) a [roda](http://zehfernando.com/2013/in-defense-of-reinventing-the-wheel/), estamos encapsulando o core de todos os nossos projetos, em uma framework que realmente nos traga produtividade. Um projeto de login+signup+votação clássico, não precisa mais de dois devs. Não precisa de um framework gigante que faz ORM+rotas. Não tem confusão de especificação. E o mais importante: podemos instalar em qualquer lugar, para qualquer cliente.
 
 ### Contributing
-Isso significa, que o dl-api não é mágico. Ele é _apenas_ um framework interno. Que todos os devs devem contribuir e ajudar a evoluir. Ele é uma das inúmeras peças que vamos ter para evitar repetição, para aumentar inovação e ir mais cedo pra casa. Ou seja: se tem bug, se falta uma feature que você precisa, faça você mesmo. 
+Isso significa que o dl-api não é mágico. Ele é _apenas_ um framework interno. Que todos os devs devem contribuir e ajudar a evoluir. Ele é uma das inúmeras peças que vamos ter para evitar repetição, para aumentar inovação e ir mais cedo pra casa. Ou seja: se tem bug, se falta uma feature que você precisa, faça você mesmo. 
 
 Você pode fazer isso de diversas formas:
 1) Abrir um issue (uma sugestão de feature, report de bug) em um desses repos:
@@ -36,6 +36,6 @@ O dl-api é um padrão a partir de agora. O seu próximo projeto certamente usar
 
 Vamos eliminar o gap entre front-end e back-end. Se você é front-end (HTML, iOS, Android, whatever), você certamente vai mexer em PHP para extender um módulo e implementar uma nova feature. Ou apenas melhorar o client JavaScript. Se você é back-end, você vai ajudar a criar diversos módulos, resolver bugs e gerar novas ferramentas a partir disso. 
 
-Nesse estágio é importante abraçar a causa e fazer acontecer. Contribuir. Não podemos mais perder tempo com o trivial. 
+Nesse estágio é importante abraçar a causa e fazer acontecer. Contribuir (inclusive com esse About). Não podemos mais perder tempo com o trivial. 
 
 
