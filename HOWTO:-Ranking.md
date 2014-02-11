@@ -17,7 +17,7 @@ FB.api({method: 'fql.query', query:fql}, function(data){
     for(var i = 0; i<data.length; i++){
         friends_ids.push(data[i].uid);
     }
-    client.collection('users').where('_id', 'in', friends_ids).then(function(response){
+    client.collection('auth').where('facebook_id', 'in', friends_ids).then(function(response){
         console.log(response);
     });
 });
