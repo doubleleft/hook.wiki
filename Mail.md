@@ -1,24 +1,21 @@
-Drivers suportados:
----
+**Drivers suportados:**
 
-- mail
-- sendmail
-- smtp
-- sendgrid (preset)
-- gmail (preset)
-- amazon_ses (preset)
+- `mail`
+- `sendmail`
+- `smtp`
+- `sendgrid` (preset)
+- `gmail` (preset)
+- `amazon_ses` (preset)
 
 Existem alguns [presets](https://github.com/doubleleft/dl-api/tree/master/api/app/core/mailer/presets) de configuração para SMTP, fazendo necessário somente a configuração de username/password dos serviços.
 
-Configurando a aplicação via commandline
----
+**Configurando a aplicação via commandline**
 
     dl-api config:set mail.driver=sendgrid
     dl-api config:set mail.username=user@domain.com
     dl-api config:set mail.password=password123
 
-Enviando emails
----
+**Enviando emails**
 
 ```php
 Mail::send(array(
