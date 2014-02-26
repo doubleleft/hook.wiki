@@ -1,4 +1,6 @@
-To install `dl-api` commandline interface, enter `commandline` directory, and run `sudo make`. You need [composer](http://getcomposer.org) globally available on your $PATH.
+To install `dl-api` commandline interface, enter `commandline` directory, and run `sudo make`. 
+
+You need [composer](http://getcomposer.org) globally available on your $PATH.
 
 Global scope:
 ---
