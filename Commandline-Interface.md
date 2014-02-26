@@ -10,8 +10,8 @@ Application scope:
 For application scope, you may provide `--app <app-name>` or create a file called `.dl-config` on your root, identifying your admin credentials and endpoint.
 
 - `config`: List all app configurations
-- `config:remove`: Remove configuration from app.
 - `config:set`: Set a configuration to app.
+- `config:remove`: Remove configuration from app.
 - `db:seed [<seed-file>]`: Execute seeds file.
 - `generate:observer <collection-name>`: Generate observer class for collection events.
 - `generate:route <method> <path>`: Generate a custom route for the application.
