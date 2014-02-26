@@ -9,11 +9,6 @@
 
 Existem alguns [presets](https://github.com/doubleleft/dl-api/tree/master/api/app/core/mailer/presets) de configuração para SMTP, fazendo necessário somente a configuração de username/password dos serviços.
 
-**Configurando a aplicação via commandline**
-
-    dl-api config:set mail.driver=sendgrid
-    dl-api config:set mail.username=user@domain.com
-    dl-api config:set mail.password=password123
 
 **Enviando emails**
 
@@ -25,3 +20,9 @@ Mail::send(array(
   'from' => "de@dominio.com"
 ));
 ```
+
+**Configurando a aplicação via commandline**
+
+    dl-api config:set mail.driver=sendgrid
+    dl-api config:set mail.username=user@domain.com
+    dl-api config:set mail.password=password123
