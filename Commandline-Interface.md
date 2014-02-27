@@ -31,3 +31,4 @@ Options:
 - `--json`: JSON output. Useful to automate/integrate CLI workflow.
 - `--endpoint <argument>`: Define host endpoint. Default: http://dl-api.ddll.co/
 - `--debug`: Enable HTTP debugging.
+- `--config`: Define an alternative config file name
