@@ -1,4 +1,3 @@
-
 ## Ubuntu
 
 First you have to clone dl-api repository.
@@ -30,7 +29,5 @@ First you have to clone dl-api repository.
 `sudo add-apt-repository ppa:chris-lea/node.js` <br/>
 `sudo apt-get update` <br/>
 `sudo apt-get install nodejs` <br/>
-4. Do not have NPM ? <br/>
+5. Do not have NPM ? <br/>
 `sudo apt-get install npm` <br/>
-4. Do not have NodeJS ?
-``
