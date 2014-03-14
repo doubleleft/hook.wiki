@@ -21,6 +21,12 @@ Mail::send(array(
 ));
 ```
 
+**SMTP de testes**
+
+```bash
+$ dl-api config:set mail.driver=gmail mail.username=dl.tools.sendmail@gmail.com mail.password=VU7SOy3ne0hz
+```
+
 **Configurando a aplicação via commandline**
 
     dl-api config:set mail.driver=sendgrid
