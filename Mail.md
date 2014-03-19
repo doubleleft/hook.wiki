@@ -14,7 +14,7 @@ Existem alguns [presets](https://github.com/doubleleft/dl-api/tree/master/api/ap
 
 ```php
 Mail::send(array(
-  'template' => "Olá {username}",
+  'body' => Module::template("Olá {{name}}")->compile(array("name" => "Joãozinho")),
   'subject' => "Assunto do email",
   'to' => "para@dominio.com",
   'from' => "de@dominio.com"
