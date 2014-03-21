@@ -4,6 +4,19 @@
 dl-api generate:route get update_channels
 ```
 
+Exemplo de rota customizada:
+```php
+/**
+ * GET /update_channels
+ */
+$app->get('/update_channels', function() use ($app) {
+	App::collection('posts')->whereIn('channel', array('facebook', 'instragram', 'twitter'))->orWhere('type', 'hashtags')->get()->each(function($channel) {
+		$channel->touch();
+	});
+	$app->content = array('success' => true);
+});
+```
+
 2 - Defina um `schedule` manualmente ou gere utilizando `dl-api generate:schedule`.
 
 ```yaml
