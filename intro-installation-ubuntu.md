@@ -1,38 +1,9 @@
-First you have to clone dl-api repository.
-
-`git clone https://github.com/doubleleft/dl-api.git`
-
-Now choose the OS that are you using.
-
-## OS X
-
-### Installing API
-1. `cd ./dl-api/api`
-2. `sudo php composer.phar install`
-3. Wait for dependencies installation.
-
-### Installing Command-Line
-
-1. `cd ./dl-api/commandline`
-2. `sudo make`
-3. Wait for dependencies installation.
-
-### Possible problems during the installing
-
-1. Do not have composer ? <br/>
-`cd /usr/bin/` <br/>
-`curl -sS https://getcomposer.org/installer | php -d detect_unicode=Off` <br/>
-
-
-## Ubuntu
-
-
+## Installing in Ubuntu
 
 ### Installing API
 1. `cd ./dl-api/api`
 2. `sudo composer.phar install`
 3. Wait for dependencies installation.
-
 
 ### Installing Command-Line
 
