@@ -24,7 +24,7 @@ Table of Contents
 - [Routes](Routes)
 
 **Database**
-- [Seeding](Database:-Seeding)
+- [Seeding](Seeding-the-database)
 
 **Extending the Backend**
 - [Collection observers](Collection-observers)
