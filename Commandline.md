@@ -17,7 +17,7 @@ For application scope, you may provide `--app <app-name>` or create a file calle
 - `config:remove`: Remove configuration from app.
 - `db:seed [<seed-file>]`: Execute seeds file.
 - `generate:observer <collection-name>`: Generate observer class for collection events.
-- `generate:route <method> <path>`: Generate a custom route for the application.
+- `generate:route <path> [<method=GET>]`: Generate a custom route for the application.
 - `generate:template <template-name>`: Generate HTML template.
 - `key:new`: Create a new key to application.
 - `module:remove <module-name>`: Remove a module from application

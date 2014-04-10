@@ -21,7 +21,7 @@ Table of Contents
 
 - [Authentication](Authentication)
 - [Collections](Collections)
-- [Routes](Routes)
+- [REST API](REST-API)
 
 **Database**
 - [Seeding](Seeding-the-database)
