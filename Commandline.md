@@ -1,6 +1,3 @@
-Commandline
-===
-
 You'll need to use `dl-api` commandline frequently from now. It will helps you
 for daily tasks.
 

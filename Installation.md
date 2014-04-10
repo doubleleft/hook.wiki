@@ -1,6 +1,3 @@
-Installation
-===
-
 Firstly, You need [node.js](http://nodejs.org/) installed for commandline
 support.
 
