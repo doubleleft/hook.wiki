@@ -1,6 +1,3 @@
-Database: Seeding
-===
-
 To generate database seed file, run `generate:seed {collection-name}` from
 commandline.
 

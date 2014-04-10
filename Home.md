@@ -1,4 +1,4 @@
-[About](About.md)
+[About](About)
 
 **WORK IN PROGRESS**
 
@@ -13,27 +13,27 @@ Table of Contents
 
 **Getting Started**
 
-- [Installation](intro-installation.md)
-- [Configuration](intro-configuration.md)
-- [Commandline](intro-commandline.md)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Commandline](Commandline)
 
 **Learning More**
 
-- [Authentication](learning-authentication.md)
-- [Collections](learning-collections.md)
-- [Routes](learning-routes.md)
+- [Authentication](Authentication)
+- [Collections](Collections)
+- [Routes](Routes)
 
 **Database**
-- [Seeding](database-seeding.md)
+- [Seeding](Database:-Seeding)
 
 **Extending the Backend**
-- [Collection observers](ext-observers.md)
-- [Custom routes](ext-routes.md)
-- [Task scheduler](backend-task-scheduler.md)
+- [Collection observers](Collection-observers)
+- [Custom routes](Custom-routes)
+- [Task scheduler](Task-scheduler)
 
 **Backend modules**
-- [Querying database](backend-modules-quering-database.md)
-- [Sending mails](backend-modules-mail.md)
+- [Querying database](Querying-the-database)
+- [Sending mails](Sending-mails)
 
 **Tutorials**
-- [Score ranking](tutorial-ranking.md)
+- [Score ranking](Tutorial:-Score-ranking)

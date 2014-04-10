@@ -1,5 +1,3 @@
-## Installing in Ubuntu
-
 ### Installing API
 1. `cd ./dl-api/api`
 2. `sudo composer.phar install`

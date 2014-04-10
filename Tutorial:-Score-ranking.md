@@ -1,6 +1,3 @@
-Tutorial: Ranking
-===
-
 Get User position on ranking
 ---
 

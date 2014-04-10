@@ -1,6 +1,3 @@
-Querying the database
-===
-
 dl-api uses Laravel's Eloquent under the hood, so the way to build queries is
 the same. The only difference on dl-api is that you need a Collection reference
 to start querying.
