@@ -1,4 +1,6 @@
-To generate database seed file, run `generate:seed {collection-name}` from
+Seeding is the easiest way to populate your default application's data.
+
+To generate a collection seed file, run `generate:seed {collection_name}` from
 commandline.
 
 ```bash
