@@ -36,4 +36,4 @@ Table of Contents
 - [Sending mails](Sending-mails)
 
 **Tutorials**
-- [Score ranking](Tutorial:-Score-ranking)
+- [Score ranking](Tutorial-score-ranking)

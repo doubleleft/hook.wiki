@@ -1,3 +1,8 @@
+When extending back-end code, it's possible to use any of the core dependencies.
+Read the [API documentation](http://doubleleft.github.io/dl-api/) for details.
+
+***
+
 Sometimes you need some extra work done in the server-side, such as scraping
 websites, accessing remote API's, etc.
 
