@@ -37,3 +37,9 @@ Table of Contents
 
 **Tutorials**
 - [Score ranking](Tutorial-score-ranking)
+
+Deployment
+---
+
+- [Deploying on Heroku](Deploying-on-Heroku)
+- [Deploying on Google App Engine](Deploying-on-Google-App-Engine)
