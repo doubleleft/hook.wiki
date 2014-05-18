@@ -13,7 +13,7 @@ Create a deployment hook to install `composer` dependencies.
 
     mkdir -p .openshift/action_hooks
 
-Deployment hook file: **.openshift/action_hooks/deploy** (needs `chmod +x`)
+Deployment hook file: `.openshift/action_hooks/deploy` (needs `chmod +x`)
 
     #!/bin/bash
     # Credits: http://stanlemon.net/2013/03/22/composer-on-openshift/
