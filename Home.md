@@ -42,4 +42,5 @@ Deployment
 ---
 
 - [Deploying on Heroku](Deploying-on-Heroku)
+- [Deploying on OpenShift](Deploying-on-OpenShift)
 - [Deploying on Google App Engine](Deploying-on-Google-App-Engine)
