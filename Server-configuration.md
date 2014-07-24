@@ -26,7 +26,7 @@ For IIS you will need to install URL Rewrite for IIS and then add the following 
     <system.webServer>
         <rewrite>
             <rules>
-                <rule name="Toro" stopProcessing="true">
+                <rule name="Hook" stopProcessing="true">
                     <match url="^(.*)$" />
                     <conditions logicalGrouping="MatchAll">
                         <add input="{REQUEST_FILENAME}" matchType="IsFile" negate="true" />
