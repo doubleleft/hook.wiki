@@ -41,6 +41,7 @@ Table of Contents
 Deployment
 ---
 
+- [Server configuration](Server-configuration)
 - [Deploying on Heroku](Deploying-on-Heroku)
 - [Deploying on OpenShift](Deploying-on-OpenShift)
 - [Deploying on Google App Engine](Deploying-on-Google-App-Engine)
