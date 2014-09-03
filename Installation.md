@@ -11,6 +11,6 @@ Now, clone [doubleleft/hook](https://github.com/doubleleft/hook.git) repository,
 
 ```bash
 git clone https://github.com/doubleleft/hook.git
-cd dl-api
+cd hook
 sudo make
 ```
