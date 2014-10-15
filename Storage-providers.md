@@ -1,0 +1,50 @@
+Available storage providers:
+
+- Filesystem (default, for single instance deploy)
+- [Windows Azure](#windows-azure)
+- [Amazon AWS](#amazon-aws)
+- [Dropbox](#dropbox)
+
+After modifying your `hook-ext/config.yaml`, you'll need to run the deploy command to apply the configuration:
+
+```bash
+$ hook deploy
+```
+
+Windows Azure
+---
+
+Windows Azure Blob Storage config:
+
+```yaml
+storage:
+  provider: windows_azure
+  account: account_name
+  key: secret_key_here
+  container: uploads # optional
+```
+
+Amazon AWS
+---
+
+Amazon Web Services - Simple Storage Service config:
+
+```yaml
+storage:
+  provider: amazon_aws
+  key: YOUR_AWS_KEY
+  secret: YOUR_AWS_SECRET
+  bucket: uploads # optional
+```
+
+Dropbox
+---
+
+1. Create an [Dropbox API App](https://www.dropbox.com/developers/apps/create), with "Files and Datastores".
+2. Generate your OAuth 2 access token.
+
+```yaml
+storage:
+  provider: dropbox
+  access_token: YOUR_ACCESS_TOKEN
+```
