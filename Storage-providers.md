@@ -24,6 +24,12 @@ storage:
   container: uploads # optional
 ```
 
+Add to your `hook-ext/packages.yaml`:
+
+```yaml
+microsoft/windowsazure: dev-master
+```
+
 Amazon AWS
 ---
 
@@ -37,6 +43,12 @@ storage:
   bucket: uploads # optional
 ```
 
+Add to your `hook-ext/packages.yaml`:
+
+```yaml
+aws/aws-php-sdk: 2.7.*
+```
+
 Dropbox
 ---
 
@@ -47,4 +59,10 @@ Dropbox
 storage:
   provider: dropbox
   access_token: YOUR_ACCESS_TOKEN
+```
+
+Add to your `hook-ext/packages.yaml`:
+
+```yaml
+dropbox/dropbox-sdk: 1.1.*
 ```
