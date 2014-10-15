@@ -40,7 +40,7 @@ storage:
   provider: amazon_aws
   key: YOUR_AWS_KEY
   secret: YOUR_AWS_SECRET
-  bucket: uploads # optional
+  bucket: uploads
 ```
 
 Add to your `hook-ext/packages.yaml`:
