@@ -30,6 +30,7 @@ Table of Contents
 - [Collection observers](Collection-observers)
 - [Custom routes](Custom-routes)
 - [Task scheduler](Task-scheduler)
+- [Storage providers](Storage-providers)
 
 **Backend modules**
 - [Querying database](Querying-the-database)
