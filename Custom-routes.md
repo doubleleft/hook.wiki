@@ -25,7 +25,7 @@ routes are always in JSON format.
  */
 Router::get('/update_something', function()
 {
-    Response::setBody(json_encode(array("hey" => "It works")));
+    return array("hey" => "It works");
 });
 ```
 
