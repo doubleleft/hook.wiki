@@ -1,5 +1,5 @@
 When extending back-end code, it's possible to use any of the core dependencies.
-Read the [API documentation](http://doubleleft.github.io/dl-api/) for details.
+Read the [API documentation](http://doubleleft.github.io/hook/) for details.
 
 ***
 
@@ -7,7 +7,7 @@ Sometimes you need some extra work done in the server-side, such as scraping
 websites, accessing remote API's, etc.
 
 ```bash
-$ dl-api generate:route update_something
+$ hook generate:route update_something
 Route created at 'dl-ext/routes/get_update_something.php'.
 ```
 
@@ -31,11 +31,11 @@ $app->get('/update_something', function() use ($app) {
 Let's upload the route and test what happens.
 
 ```bash
-$ dl-api module:upload
+$ hook module:upload
 Uploading: 'dl-ext/routes/get_update_something.php'
 ```
 
 ```bash
-$ dl-api console
-dl-api: javascript> dl.get('update_something')
+$ hook console
+hook: javascript> dl.get('update_something')
 { hey: 'It works!' }
