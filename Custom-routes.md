@@ -31,7 +31,7 @@ $app->get('/update_something', function() use ($app) {
 Let's upload the route and test what happens.
 
 ```bash
-$ hook module:upload
+$ hook deploy
 Uploading: 'dl-ext/routes/get_update_something.php'
 ```
 
