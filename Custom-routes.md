@@ -8,7 +8,7 @@ websites, accessing remote API's, etc.
 
 ```bash
 $ hook generate:route update_something
-Route created at 'dl-ext/routes/get_update_something.php'.
+Route created at 'hook-ext/routes/get_update_something.php'.
 ```
 
 By default, `generate:route` command will define a route using `GET` HTTP verb.
@@ -23,8 +23,9 @@ routes are always in JSON format.
 /**
  * GET /update_something
  */
-$app->get('/update_something', function() use ($app) {
-	$app->content = array('hey' => 'It works!');
+Router::get('/update_something', function()
+{
+    return $this->json(array("hey" => "It works"));
 });
 ```
 
@@ -32,10 +33,10 @@ Let's upload the route and test what happens.
 
 ```bash
 $ hook deploy
-Uploading: 'dl-ext/routes/get_update_something.php'
+Uploading: 'hook-ext/routes/get_update_something.php'
 ```
 
 ```bash
 $ hook console
-hook: javascript> dl.get('update_something')
+hook: javascript> hook.get('update_something')
 { hey: 'It works!' }
