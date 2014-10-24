@@ -60,3 +60,16 @@ Table of supported data-types:
 | medium_integer | auto_increment, unsigned |
 | tiny_integer | auto_increment, unsigned |
 | small_integer | auto_increment, unsigned |
+
+**Relationships**
+
+```yaml
+authors:
+  relationships:
+    has_many:
+      - posts
+
+posts:
+  relationships:
+    belongs_to: authors
+```
