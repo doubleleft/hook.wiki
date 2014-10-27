@@ -60,7 +60,7 @@ storage:
 Add to your `hook-ext/packages.yaml`:
 
 ```yaml
-microsoft/windowsazure: dev-master
+microsoft/windowsazure: 0.4.0
 ```
 
 ### Amazon AWS
