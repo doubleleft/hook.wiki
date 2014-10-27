@@ -1,40 +1,24 @@
 [About](About)
 
-**WORK IN PROGRESS**
-
-Philosophy
----
-
-_need a profound inspiring groselhation here. write less code + productivity +
-keep it simple._
-
 Table of Contents
 ---
 
 **Getting Started**
 
 - [Installation](Installation)
-- [Configuration](Configuration)
-- [Commandline](Commandline)
 
-**Learning More**
-
-- [Authentication](Authentication)
-- [Collections](Collections)
-- [REST API](REST-API)
-
-**Database**
-- [Seeding](Seeding-the-database)
-
-**Extending the Backend**
+**How to use**
+- [Seeding collections](Seeding-collections)
 - [Collection observers](Collection-observers)
 - [Custom routes](Custom-routes)
-- [Task scheduler](Task-scheduler)
-- [Storage providers](Storage-providers)
-
-**Backend modules**
 - [Querying database](Querying-the-database)
 - [Sending mails](Sending-mails)
+- [Composer packages](Composer-dependencies)
+- [Task scheduler](Task-scheduler)
+- [Schema definition](Schema-definition)
+
+**Application configuration**
+- [Application configs](Application-configs)
 
 **Tutorials**
 - [Score ranking](Tutorial-score-ranking)

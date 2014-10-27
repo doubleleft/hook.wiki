@@ -1,5 +1,8 @@
-Firstly, You need [node.js](http://nodejs.org/) installed for commandline
-support.
+Requirements
+
+- PHP 5.4+
+- [NodeJS](http://nodejs.org/)
+- Composer
 
 If you don't have `composer` installed, you'll need it available globally:
 

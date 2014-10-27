@@ -1,5 +1,5 @@
 When extending back-end code, it's possible to use any of the core dependencies.
-Read the [API documentation](http://doubleleft.github.io/dl-api/) for details.
+Read the [API documentation](http://doubleleft.github.io/hook/) for details.
 
 ***
 
@@ -16,8 +16,8 @@ To demonstrate with a real-world example, let's customize our
 register in.
 
 ```bash
-$ dl-api generate:observer auth
-Observer created at 'dl-ext/observers/auth.php'.
+$ hook generate:observer auth
+Observer created at 'hook-ext/observers/auth.php'.
 ```
 
 ```php
@@ -38,16 +38,16 @@ class Auth {
 Let's upload the module and test what happens.
 
 ```bash
-$ dl-api module:upload
-Uploading: 'dl-ext/observers/auth.php'
+$ hook module:upload
+Uploading: 'hook-ext/observers/auth.php'
 ```
 
 ```
-$ dl-api console
-dl-api: javascript> dl.auth.authenticate('email', {email: "endel.dreyer@gmail.com", password: "123"})
+$ hook console
+hook: javascript> dl.auth.authenticate('email', {email: "endel.dreyer@gmail.com", password: "123"})
 Error: Only doubleleft.com members can register here.
 
-dl-api: javascript> dl.auth.authenticate('email', {email: "edreyer@doubleleft.com", password: "123"})
+hook: javascript> dl.auth.authenticate('email', {email: "edreyer@doubleleft.com", password: "123"})
 { email: 'edreyer@doubleleft.com',
   updated_at: 1397149349,
   created_at: 1397149349,
@@ -61,8 +61,8 @@ It's possible to change the default JSON response of each collection item by
 overriding the observer `toArray` method. Example:
 
 ```bash
-$ dl-api generate:observer posts
-Observer created at 'dl-ext/observers/posts.php'.
+$ hook generate:observer posts
+Observer created at 'hook-ext/observers/posts.php'.
 ```
 
 ```php
@@ -85,14 +85,14 @@ class Posts {
 Let's upload the module and test what happens.
 
 ```bash
-$ dl-api module:upload
-Uploading: 'dl-ext/observers/posts.php'
+$ hook module:upload
+Uploading: 'hook-ext/observers/posts.php'
 ```
 
 ```
-$ dl-api console
+$ hook console
 
-dl-api: javascript> dl.collection('posts').create({title: "Hello", expired: false})
+hook: javascript> dl.collection('posts').create({title: "Hello", expired: false})
 { title: 'Hello',
   expired: false,
   app_id: '36',
@@ -100,10 +100,10 @@ dl-api: javascript> dl.collection('posts').create({title: "Hello", expired: fals
   created_at: 1397150195,
   _id: 1380 }
 
-dl-api: javascript> dl.collection('posts').create({title: "World", expired: true})
+hook: javascript> dl.collection('posts').create({title: "World", expired: true})
 { name: 'This item was expired.' }
 
-dl-api: javascript> dl.collection('posts').then()
+hook: javascript> dl.collection('posts').then()
 ┌──────────────────────────┬─────────┬─────────┐
 │ _id                      │ title   │ expired │
 ├──────────────────────────┼─────────┼─────────┤

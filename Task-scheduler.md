@@ -4,8 +4,8 @@ called at a time interval.
 Let's generate a schedule template:
 
 ```bash
-$ dl-api generate:schedule
-Schedule configuration created at 'dl-ext/schedule.yaml'.
+$ hook generate:schedule
+Schedule configuration created at 'hook-ext/schedule.yaml'.
 ```
 
 On schedule configuration, it's possible to specify intervals such as `daily`,
@@ -15,23 +15,23 @@ The following example configure the route `GET /update_something` to run every
 day.
 
 ```yaml
-# dl-ext/schedule.yaml
+# hook-ext/schedule.yaml
 schedule:
   - task: update_something
     schedule: daily
 ```
 
-After uploading the schedule, the crontab will install this configuration on the
-server.
+After deployng your application, the crontab will install this configuration on
+the server.
 
 ```bash
-dl-api schedule:upload
+hook deploy
 ```
 
-To view your raw crontab schedule, use `dl-api schedule`:
+To view your raw crontab schedule, use `hook schedule`:
 
 ```
-0 0 * * * curl -XGET -H 'X-App-Id: 36' -H 'X-App-Key: e12d3031809230dcb0d62086709d079e' 'http://dl-api.ddll.co:8280/index.php/update_something' 2>&1 /dev/null
+0 0 * * * curl -XGET -H 'X-App-Id: 36' -H 'X-App-Key: e12d3031809230dcb0d62086709d079e' 'http://hook.ddll.co:8280/index.php/update_something' 2>&1 /dev/null
 ```
 
 Advanced crontab expressions

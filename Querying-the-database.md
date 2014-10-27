@@ -1,5 +1,5 @@
-dl-api uses Laravel's Eloquent under the hood, so the way to build queries is
-the same. The only difference on dl-api is that you need a Collection reference
+hook uses Laravel's Eloquent under the hood, so the way to build queries is
+the same. The only difference on hook is that you need a Collection reference
 to start querying.
 
 Example retrieving a Collection reference:

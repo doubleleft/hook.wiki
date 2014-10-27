@@ -1,13 +1,10 @@
-To deploy on OpenShift, it's only necessary to upload `/api/` directory that's in dl-api repository.
 
-    git clone git@github.com:doubleleft/dl-api.git ./dl-api-temp
-    mv ./dl-api-temp/api ./dl-api-openshift
-    rm -R ./dl-api-temp
-    cd dl-api-openshift
+    git clone git@github.com:doubleleft/hook.git
+    cd hook
 
 Create a PHP-5.4 app from [OpenShift console](https://openshift.redhat.com/app/console/application_types?tag=php)
 
-    git remote add origin ssh://53791a514382ec417500014f@php-dlapi.rhcloud.com/~/git/php.git/
+    git remote add openshift ssh://53791a514382ec417500014f@php-dlapi.rhcloud.com/~/git/php.git/
 
 Create a deployment hook to install `composer` dependencies.
 
@@ -30,6 +27,6 @@ Deployment hook file: `.openshift/action_hooks/deploy` (needs `chmod +x`)
 
 Push your application to deploy:
 
-    $ git push origin master
+    $ git push openshift master
 
 Live demo: [http://php-dlapi.rhcloud.com/](http://php-dlapi.rhcloud.com/)
