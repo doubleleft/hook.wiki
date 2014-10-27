@@ -1,5 +1,5 @@
-- [Mail](#Mail)
-- [Storage providers](#Storage-providers)
+- [Mail](#mail)
+- [Storage providers](#storage-providers)
 
 Remember to deploy your application with the following command to apply any
 change.
@@ -61,6 +61,9 @@ Add to your `hook-ext/packages.yaml`:
 
 ```yaml
 microsoft/windowsazure: 0.4.0
+pear-pear.php.net/mail_mime: "*"
+pear-pear.php.net/http_request2: "*"
+pear-pear.php.net/mail_mimedecode: "*"
 ```
 
 ### Amazon AWS
