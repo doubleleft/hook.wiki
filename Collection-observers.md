@@ -11,9 +11,8 @@ Observers can listen to collection item events, such as `creating`, `created`,
 
 You may cancel any `*ing` event by returning false, or throwing an exception.
 
-To demonstrate with a real-world example, let's customize our
-[auth](Authentication) Collection to allow only specific domain members to
-register in.
+To demonstrate with a real-world example, let's customize our auth Collection to
+allow only specific domain members to register in.
 
 ```bash
 $ hook generate:observer auth
@@ -44,10 +43,10 @@ Uploading: 'hook-ext/observers/auth.php'
 
 ```
 $ hook console
-hook: javascript> dl.auth.authenticate('email', {email: "endel.dreyer@gmail.com", password: "123"})
+hook: javascript> hook.auth.authenticate({email: "endel.dreyer@gmail.com", password: "123"})
 Error: Only doubleleft.com members can register here.
 
-hook: javascript> dl.auth.authenticate('email', {email: "edreyer@doubleleft.com", password: "123"})
+hook: javascript> hook.auth.authenticate({email: "edreyer@doubleleft.com", password: "123"})
 { email: 'edreyer@doubleleft.com',
   updated_at: 1397149349,
   created_at: 1397149349,
@@ -92,7 +91,7 @@ Uploading: 'hook-ext/observers/posts.php'
 ```
 $ hook console
 
-hook: javascript> dl.collection('posts').create({title: "Hello", expired: false})
+hook: javascript> hook.collection('posts').create({title: "Hello", expired: false})
 { title: 'Hello',
   expired: false,
   app_id: '36',
@@ -100,10 +99,10 @@ hook: javascript> dl.collection('posts').create({title: "Hello", expired: false}
   created_at: 1397150195,
   _id: 1380 }
 
-hook: javascript> dl.collection('posts').create({title: "World", expired: true})
+hook: javascript> hook.collection('posts').create({title: "World", expired: true})
 { name: 'This item was expired.' }
 
-hook: javascript> dl.collection('posts').then()
+hook: javascript> hook.collection('posts').then()
 ┌──────────────────────────┬─────────┬─────────┐
 │ _id                      │ title   │ expired │
 ├──────────────────────────┼─────────┼─────────┤

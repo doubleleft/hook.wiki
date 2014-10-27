@@ -3,7 +3,7 @@ Get User position on ranking
 
 ```javascript
 var userCurrentScore = 1500;
-dl.collection('users').where('score','>',userCurrentScore).count(function(position){
+hook.collection('users').where('score','>',userCurrentScore).count(function(position){
     console.log(position);
 });
 ```
@@ -21,7 +21,7 @@ FB.api({method: 'fql.query', query:fql}, function(data){
     for(var i = 0; i<data.length; i++){
         friends_ids.push(data[i].uid);
     }
-    dl.collection('auth').where('facebook_id', 'in', friends_ids).then(function(response){
+    hook.collection('auth').where('facebook_id', 'in', friends_ids).then(function(response){
         console.log(response);
     });
 });

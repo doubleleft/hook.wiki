@@ -8,7 +8,7 @@ change.
 hook deploy
 ```
 
-Mail ([back to top](#))
+Mail
 ---
 
 **Supported drivers:**
@@ -35,7 +35,7 @@ mail:
   password: password123
 ```
 
-Storage providers ([back to top](#))
+Storage providers
 ---
 
 Available storage providers:
@@ -45,7 +45,7 @@ Available storage providers:
 - [Amazon AWS](#amazon-aws)
 - [Dropbox](#dropbox)
 
-**Windows Azure**
+### Windows Azure
 
 Windows Azure Blob Storage config:
 
@@ -63,7 +63,7 @@ Add to your `hook-ext/packages.yaml`:
 microsoft/windowsazure: dev-master
 ```
 
-**Amazon AWS**
+### Amazon AWS
 
 Amazon Web Services - Simple Storage Service config:
 
@@ -81,7 +81,7 @@ Add to your `hook-ext/packages.yaml`:
 aws/aws-php-sdk: 2.7.*
 ```
 
-**Dropbox**
+### Dropbox
 
 1. Create an [Dropbox API App](https://www.dropbox.com/developers/apps/create), with "Files and Datastores".
 2. Generate your OAuth 2 access token.
