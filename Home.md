@@ -30,7 +30,7 @@ Deployment
 - [Vagrant / Saltstack](Vagrant---Saltstack)
 - [Websockets](Websockets-(deployment))
 
-Deploying on PaaS:
+**Deploying on PaaS:**
 
 - [Deploying on Heroku](Deploying-on-Heroku)
 - [Deploying on OpenShift](Deploying-on-OpenShift)
