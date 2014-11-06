@@ -26,6 +26,7 @@ Table of Contents
 Deployment
 ---
 
+- [Vagrant / Saltstack](Vagrant---Saltstack)
 - [Server configuration](Server-configuration)
 - [Deploying on Heroku](Deploying-on-Heroku)
 - [Deploying on OpenShift](Deploying-on-OpenShift)
