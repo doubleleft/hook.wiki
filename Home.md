@@ -26,8 +26,12 @@ Table of Contents
 Deployment
 ---
 
-- [Vagrant / Saltstack](Vagrant---Saltstack)
 - [Server configuration](Server-configuration)
+- [Vagrant / Saltstack](Vagrant---Saltstack)
+- [Websockets](Websockets-(deployment))
+
+Deploying on PaaS:
+
 - [Deploying on Heroku](Deploying-on-Heroku)
 - [Deploying on OpenShift](Deploying-on-OpenShift)
 - [Deploying on Google App Engine](Deploying-on-Google-App-Engine)
