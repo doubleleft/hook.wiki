@@ -43,10 +43,10 @@ Uploading: 'hook-ext/observers/auth.php'
 
 ```
 $ hook console
-hook: javascript> hook.auth.authenticate({email: "endel.dreyer@gmail.com", password: "123"})
+hook: javascript> hook.auth.register({email: "endel.dreyer@gmail.com", password: "123"})
 Error: Only doubleleft.com members can register here.
 
-hook: javascript> hook.auth.authenticate({email: "edreyer@doubleleft.com", password: "123"})
+hook: javascript> hook.auth.register({email: "edreyer@doubleleft.com", password: "123"})
 { email: 'edreyer@doubleleft.com',
   updated_at: 1397149349,
   created_at: 1397149349,
