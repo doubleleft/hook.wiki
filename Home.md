@@ -12,15 +12,17 @@ Table of Contents
 - [Collection observers](Collection-observers)
 - [Custom routes](Custom-routes)
 - [Querying database](Querying-the-database)
-- [Sending mails](Sending-mails)
 - [Composer packages](Composer-dependencies)
 - [Task scheduler](Task-scheduler)
 - [Schema definition](Schema-definition)
 
 **Application configuration**
-- [Application configs](Application-configs)
+- [Storage providers](Storage-providers)
+- [Email provider](Email-provider)
 
 **Tutorials**
+- [Sending mails](Sending-mails)
+- [OAuth integration](OAuth-integration)
 - [Score ranking](Tutorial-score-ranking)
 
 Deployment
