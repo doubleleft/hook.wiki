@@ -18,7 +18,7 @@ Table of Contents
 
 **Application configuration**
 - [Storage providers](Storage-providers)
-- [Email provider](Email-provider)
+- [Email providers](Email-providers)
 
 **Tutorials**
 - [Sending mails](Sending-mails)
