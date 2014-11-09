@@ -1,8 +1,3 @@
-[About](About)
-
-Table of Contents
----
-
 **Getting Started**
 
 - [Installation](Installation)
