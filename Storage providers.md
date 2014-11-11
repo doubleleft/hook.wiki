@@ -5,7 +5,7 @@ change.
 hook deploy
 ```
 
-Available storage providers:
+**Available storage providers:**
 
 - Filesystem (default, for single instance deploy)
 - [Windows Azure](#windows-azure)
