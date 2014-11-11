@@ -1,16 +1,16 @@
-Remember to deploy your application with the following command to apply any
-change.
-
-```
-hook deploy
-```
-
 **Available storage providers:**
 
 - Filesystem (default, for single instance deploy)
 - [Windows Azure](#windows-azure)
 - [Amazon AWS](#amazon-aws)
 - [Dropbox](#dropbox)
+
+Remember to deploy your application with the following command to apply any
+change.
+
+```
+hook deploy
+```
 
 ### Windows Azure
 
