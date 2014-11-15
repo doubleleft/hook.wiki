@@ -1,5 +1,9 @@
 ### Server Configuration
 
+- [Apache](#apache)
+- [Nginx](#nginx)
+- [IIS](#iis)
+
 #### Apache
 
 You may need to add the following snippet in your Apache HTTP server virtual host configuration or **.htaccess** file.
@@ -15,6 +19,15 @@ RewriteRule ^(.*)$ /index.php/$1 [L]
 Alternatively, if you’re lucky enough to be using a version of Apache greater than 2.2.15, then you can instead just use this one, single line:
 ```apacheconf
 FallbackResource /index.php
+```
+
+#### Nginx
+
+Under the `server` block of your virtual host configuration, you only need to add three lines.
+```conf
+location / {
+  try_files $uri $uri/ /index.php?$query_string;
+}
 ```
 
 #### IIS
@@ -38,13 +51,4 @@ For IIS you will need to install URL Rewrite for IIS and then add the following 
         </rewrite>
     </system.webServer>
 </configuration>
-```
-
-#### Nginx
-
-Under the `server` block of your virtual host configuration, you only need to add three lines.
-```conf
-location / {
-  try_files $uri $uri/ /index.php?$query_string;
-}
 ```
