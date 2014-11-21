@@ -61,7 +61,8 @@ Table of supported data-types:
 | tiny_integer | auto_increment, unsigned |
 | small_integer | auto_increment, unsigned |
 
-**Relationships**
+Relationships
+---
 
 ```yaml
 authors:
