@@ -47,5 +47,3 @@ return array(
 ```
 
 Push it again, and you are ready to go.
-
-Live demo: [http://hook-demo.herokuapp.com/](http://hook-demo.herokuapp.com/)
