@@ -18,7 +18,7 @@ It's possible to downgrade hook's code to support PHP 5.3 version using [php-cod
    composer install
    ```
 
-3. Run the tool against hook directory to downgrade it's core and vendor features to 5.3. It's important that you have run `composer install` to install hook's dependencies here.
+3. Run the tool against hook directory to downgrade it's core and vendor features to 5.3. It's important that you have run `composer install` to install hook's dependencies before this step.
 
    ```
    ./php-code-downgrade ../hook
