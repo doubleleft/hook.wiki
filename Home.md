@@ -26,6 +26,7 @@ Deployment
 - [Server configuration](Server-configuration)
 - [Vagrant / Saltstack](Vagrant---Saltstack)
 - [Websockets](Websockets-(deployment))
+- [Deploying on PHP 5.3](Deploying-on-PHP-5.3)
 
 **Deploying on PaaS:**
 
