@@ -7,6 +7,9 @@ oauth:
   Facebook:
     app_id: 'facebook_app_id'
     app_secret: 'facebook_app_secret'
+ Google:
+  client_id: 'google_client_id'
+  client_secret: 'google_client_secret'
 ```
 
 ```yaml
@@ -14,6 +17,7 @@ oauth:
 opauth/opauth: "dev-master"
 opauth/twitter: "dev-master"
 opauth/facebook: "dev-master"
+opauth/google: "dev-master"
 ```
 
 ```bash
