@@ -1,13 +1,8 @@
-Remember to deploy your application with the following command to apply any
-change.
-
-```
-hook deploy
-```
+You can change your email service provider at any time be editing your `hook-ext/config.yaml`'s `mail` section.
 
 **Supported drivers:**
 
-- `mail`
+- `mail` (default)
 - `sendmail`
 - `smtp`
 - `sendgrid` ([preset](https://github.com/doubleleft/hook/tree/master/src/Mailer/presets/sendgrid.php))
@@ -16,15 +11,21 @@ hook deploy
 
 **Example:**
 
-    hook config:set mail.driver=sendgrid
-    hook config:set mail.username=user@domain.com
-    hook config:set mail.password=password123
-
-This will generate a YAML file with the following configurations:
-
 ```yaml
+# hook-ext/config.yaml
+
 mail:
   driver: sendgrid
   userame: user@domain.com
   password: password123
 ```
+
+Remember to deploy your application with the following command to apply any
+change.
+
+```
+hook deploy
+```
+
+**Related content:**
+- [Sending mails](https://github.com/doubleleft/hook/wiki/Sending-mails)
