@@ -2,18 +2,21 @@
 
 - [Installation](Installation)
 
-**How to use**
+**Collections**
 - [Seeding collections](Seeding-collections)
-- [Collection observers](Collection-observers)
-- [Custom routes](Custom-routes)
-- [Querying database](Querying-the-database)
-- [Composer packages](Composer-dependencies)
-- [Task scheduler](Task-scheduler)
+- [Observers](Collection-observers)
+- [Querying](Querying-the-database)
 - [Schema definition](Schema-definition)
 
 **Application configuration**
+- [Security](Security-configuration)
+- [Composer packages](Composer-dependencies)
 - [Storage providers](Storage-providers)
 - [Email providers](Email-providers)
+- [Task scheduler](Task-scheduler)
+
+**Extending**
+- [Custom routes](Custom-routes)
 
 **Tutorials**
 - [Sending mails](Sending-mails)
