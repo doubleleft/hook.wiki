@@ -1,3 +1,3 @@
 If you're looking for front-end integration, please go to the respective repository:
 
-[JavaScript](https://github.com/doubleleft/hook-javascript) | [C# / Unity3D](https://github.com/doubleleft/hook-csharp) | [Corona SDK](https://github.com/doubleleft/hook-corona-sdk) | [PHP](https://github.com/doubleleft/hook-php) | [Ruby](https://github.com/doubleleft/hook-ruby)
+[JavaScript](https://github.com/doubleleft/hook-javascript) | [C# / Unity3D](https://github.com/doubleleft/hook-csharp) | [Corona SDK](https://github.com/doubleleft/hook-corona-sdk) | [iOS / OSX](https://github.com/doubleleft/hook-swift) | [Java / Android](https://github.com/doubleleft/hook-android) | [C++](https://github.com/doubleleft/hook-cpp) | [PHP](https://github.com/doubleleft/hook-php) | [Ruby](https://github.com/doubleleft/hook-ruby) | [Flash / ActionScript 3.0](https://github.com/doubleleft/hook-as3)
