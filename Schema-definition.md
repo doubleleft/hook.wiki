@@ -1,6 +1,20 @@
+Hook's schema allows you to lock editing collection attributes, set relationships and define new collections.
+
+To generate a schema based on your current collections:
+
 ```
-hook generate:schema books
+hook generate:schema
 ```
+
+The file __hook-ext/schema.yaml__ will be created.
+
+Note that Hook currently doesn't support changing property/field types.
+
+You can push your schema changes back to the server using the deploy command:
+```
+hook deploy
+```
+
 
 **Example:**
 
