@@ -1,7 +1,19 @@
+Templates are compiled using handlebars syntax.
+
+Generating a template from commandline:
+
 ```bash
 hook generate:template user_signup
 ...
 Template created at 'hook-ext/templates/user_signup.html'.
+```
+
+Consuming a template:
+
+```php
+$string = Module::template('user_signup.html')->compile(array(
+  'name' => "Somebody"
+));
 ```
 
 # Helpers
