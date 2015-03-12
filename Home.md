@@ -7,6 +7,7 @@
 - [Observers](Collection-observers)
 - [Querying](Querying-the-database)
 - [Schema definition](Schema-definition)
+- [Schema definition - Relationships](Schema-definition---Relationships)
 
 **Application configuration**
 - [Security](Security-configuration)
