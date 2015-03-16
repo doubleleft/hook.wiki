@@ -56,3 +56,25 @@ Generate a HTML link to the given URL.
 ```hbs
 {{ link_to "about" "About page" class="featured" }}
 ```
+
+### form
+
+Generate HTML form tag.
+
+```hbs
+{{#form method="post"}}
+  {{ input "username" }}
+  {{ input "password" type="password" }}
+{{/form}}
+```
+
+### form_for
+
+Same as `form`. Plus generated field names will have a namespace. Example: `<input name="item[name]" />`
+
+```hbs
+{{#form_for "item"}}
+  {{ input "name" }}
+  {{ input type="submit" value="Create!" }}
+{{/form}}
+```
