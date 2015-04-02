@@ -36,7 +36,11 @@ App::collection('stuff')
 ```php
 // update all items matching a filter.
 // in this example "$items_updated" will receive the number of entries that has been updated.
-$items_updated = App::collection('stuff')->where("_id" => 1)->update(["foo" => "bar"]);
+$items_updated = App::collection('stuff')->where("prop_count" => 1)->update(["foo" => "bar"]);
+```
+or
+```
+$items_updated = App::collection('stuff')->find(1)->update(["foo" => "bar"]);
 ```
 
 ## Deleting
