@@ -38,6 +38,7 @@ $stuff = App::collection('stuff')->where("_id" => 1)->update(["foo" => "bar"]);
 ```
 
 
+### Continue here...
 Read more: [http://laravel.com/docs/queries](http://laravel.com/docs/queries)
 (Generally you're good by replacing `DB::table` to `App::collection` on Query
 Builder examples.)
