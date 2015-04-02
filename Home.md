@@ -3,9 +3,9 @@
 - [Installation](Installation)
 
 **Collections**
-- [Seeding collections](Seeding-collections)
 - [Observers](Collection-observers)
 - [Querying](Querying-the-database)
+- [Seeding collections](Seeding-collections)
 - [Schema definition](Schema-definition)
 - [Schema definition - Relationships](Schema-definition---Relationships)
 
