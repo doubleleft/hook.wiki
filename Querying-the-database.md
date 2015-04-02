@@ -34,9 +34,21 @@ App::collection('stuff')
 ## Updating
 
 ```php
-$stuff = App::collection('stuff')->where("_id" => 1)->update(["foo" => "bar"]);
+// update all items matching a filter.
+// in this example "$items_updated" will receive the number of entries that has been updated.
+$items_updated = App::collection('stuff')->where("_id" => 1)->update(["foo" => "bar"]);
 ```
 
+## Deleting
+
+```php
+// remove all items matching a filter
+$items_removed = App::collection('stuff')->where("votes", '<', 100)->remove();
+
+// remove item by _id.
+// in this example, the "stuff" item with _id=42 will be removed from the database.
+App::collection('stuff')->remove(42);
+```
 
 ## Continue here...
 Read more: [http://laravel.com/docs/queries](http://laravel.com/docs/queries)
