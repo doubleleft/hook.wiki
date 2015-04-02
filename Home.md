@@ -4,7 +4,7 @@
 
 **Collections**
 - [Observers](Collection-observers)
-- [Querying](Querying-the-database)
+- [Querying - CRUD](Querying-the-database)
 - [Seeding collections](Seeding-collections)
 - [Schema definition](Schema-definition)
 - [Schema definition - Relationships](Schema-definition---Relationships)
